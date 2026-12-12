@@ -7,7 +7,7 @@ public interface IAppHealth
 {
 	/// <summary>
 	/// Gets a value indicating whether this target can collect native device signals.
-	/// Always <c>true</c> on Android and iOS. The shared <c>net10.0</c> surface is for tests.
+	/// Always <c>true</c> on Android and iOS. The shared <c>net11.0</c> surface is for tests.
 	/// </summary>
 	bool IsSupported { get; }
 
